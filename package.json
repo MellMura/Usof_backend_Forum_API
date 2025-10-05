@@ -1,0 +1,42 @@
+{
+  "name": "mkopniak-6197",
+  "version": "1.0.0",
+  "description": "",
+  "main": "db.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prestart": "node initDB.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ssh://git@git.green-lms.app:22022/challenge-370/mkopniak-6197.git"
+  },
+  "engines": { "node": ">=20.0.0", "npm": ">=10" },
+  "packageManager": "npm@10.8.2",
+  "overrides": {
+  	"minimatch": "^9.0.4",
+  	"glob": "7.2.3",
+  	"lru-cache": "^6.0.0",
+    "rimraf": "^5.0.5",
+    "graceful-fs": "^4.2.11",
+    "formidable": "^2.1.2"
+  },
+  "dependencies": {
+    "@adminjs/express": "^6.1.1",
+    "adminjs": "^7.6.1",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "express-session": "^1.18.2",
+    "express-formidable": "^1.2.0",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.1",
+    "nodemailer": "^7.0.6"
+  },
+  "author": "",
+  "license": "ISC",
+  "keywords": []
+}
+
